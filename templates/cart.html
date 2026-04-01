@@ -1,0 +1,22 @@
+<h2>Your Cart</h2>
+
+{% for item in items %}
+
+<p>
+Book: {{item[2]}} <br>
+Price: ₹{{item[3]}}
+</p>
+
+<a href="/remove/{{item[0]}}">
+<button>Remove</button>
+</a>
+
+<hr>
+
+{% endfor %}
+
+<h3>Total Price: ₹{{total}}</h3>
+
+<a href="/checkout">
+<button>Checkout</button>
+</a>

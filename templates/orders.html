@@ -1,0 +1,12 @@
+<h2>Your Orders</h2>
+
+{% for item in items %}
+
+<p>
+Book: {{item[2]}} <br>
+Price: ₹{{item[3]}}
+</p>
+
+<hr>
+
+{% endfor %}
